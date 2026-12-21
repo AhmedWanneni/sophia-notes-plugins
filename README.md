@@ -1,6 +1,6 @@
-# DaVinci Notes Plugin Registry
+# Sophia Notes Plugin Registry
 
-This repository is a static catalog of approved DaVinci Notes plugins. It
+This repository is a static catalog of approved Sophia Notes plugins. It
 contains metadata only. Plugin code remains in the author's repository and is
 published as a GitHub Release asset.
 
@@ -21,7 +21,7 @@ Add an object to `plugins.json`:
 
 The author's repository must publish `versions.json` at its default branch.
 Its keys are plugin SemVer versions and its values are the minimum compatible
-DaVinci Notes app versions. Each compatible version must have a GitHub Release
+Sophia Notes app versions. Each compatible version must have a GitHub Release
 with the declared ZIP asset. The archive must contain the Phase 2 package
 layout and a valid root `manifest.json`.
 
