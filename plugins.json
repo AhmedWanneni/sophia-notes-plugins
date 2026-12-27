@@ -1,4 +1,618 @@
 {
   "schemaVersion": 1,
-  "plugins": []
+  "plugins": [
+    {
+      "id": "eisenhower-matrix",
+      "name": "Eisenhower Matrix",
+      "author": "DaVinci Notes",
+      "description": "Organize tasks into Urgent/Important quadrants (Do Now, Schedule, Delegate, Eliminate) synced to a vault Markdown note.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "eisenhower-matrix.zip",
+      "downloadUrl": "https://sophia-notes.pages.dev/plugins/eisenhower-matrix.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "pixel-cat",
+      "name": "Pixel Cat",
+      "author": "DaVinci Notes",
+      "description": "Displays an animated dancing pixel cat in the bottom bar of the desktop app.",
+      "version": "1.1.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands"
+      ],
+      "artifact": "pixel-cat.zip",
+      "downloadUrl": "https://sophia-notes.pages.dev/plugins/pixel-cat.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    }
+  ],
+  "themes": [
+    {
+      "id": "dark-b-amber",
+      "name": "Dark B · Amber",
+      "author": "Sophia",
+      "description": "Deep charcoal surfaces paired with warm burnt-amber focus.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "amber",
+        "built-in",
+        "warm"
+      ],
+      "swatches": [
+        "#1e1e1e",
+        "#161616",
+        "#262626",
+        "#dcddde",
+        "#bb5b0f"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-dark-b-amber.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "ayu-dark",
+      "name": "Ayu Dark",
+      "author": "Ayu",
+      "description": "Crisp obsidian midnight canvas with luminous saffron-gold accents.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "ayu",
+        "minimal",
+        "high-contrast"
+      ],
+      "swatches": [
+        "#0b0e14",
+        "#0d1017",
+        "#131721",
+        "#bfbdb6",
+        "#e6b450"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-ayu-dark.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "ayu-light",
+      "name": "Ayu Light",
+      "author": "Ayu",
+      "description": "Clean daylight paper with warm tangerine highlights and soft ink.",
+      "mode": "light",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "light",
+        "ayu",
+        "paper",
+        "warm"
+      ],
+      "swatches": [
+        "#fafafa",
+        "#f3f4f5",
+        "#ffffff",
+        "#5c6166",
+        "#ff9940"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-ayu-light.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "catppuccin-frappe",
+      "name": "Catppuccin Frappé",
+      "author": "Sophia × Catppuccin",
+      "description": "Muted pastel slate with soft lavender highlights for late-night writing.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "catppuccin",
+        "pastel",
+        "built-in"
+      ],
+      "swatches": [
+        "#303446",
+        "#292c3c",
+        "#414559",
+        "#c6d0f5",
+        "#ca9ee6"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-catppuccin-frappe.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "catppuccin-latte",
+      "name": "Catppuccin Latte",
+      "author": "Sophia × Catppuccin",
+      "description": "Gentle daylight paper with crisp violet links and balanced contrast.",
+      "mode": "light",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "light",
+        "catppuccin",
+        "pastel",
+        "built-in"
+      ],
+      "swatches": [
+        "#eff1f5",
+        "#e6e9ef",
+        "#ffffff",
+        "#4c4f69",
+        "#8839ef"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-catppuccin-latte.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "light-a",
+      "name": "Light A · Paper",
+      "author": "Sophia",
+      "description": "Pure editorial white with Swiss hairline dividers and zero glare.",
+      "mode": "light",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "light",
+        "neutral",
+        "swiss",
+        "built-in"
+      ],
+      "swatches": [
+        "#ffffff",
+        "#f6f6f6",
+        "#f6f6f6",
+        "#222222",
+        "#cd47ab"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-light-a.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "minimal-dark",
+      "name": "Minimal Dark",
+      "author": "Sophia · Inspired by Minimal",
+      "description": "Distraction-free obsidian charcoal with hairline contrast and calm indigo focus.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "minimal",
+        "obsidian-inspired",
+        "clean"
+      ],
+      "swatches": [
+        "#1f1f1f",
+        "#181818",
+        "#262626",
+        "#dadada",
+        "#7f6df2"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-minimal-dark.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "minimal-light",
+      "name": "Minimal Light",
+      "author": "Sophia · Inspired by Minimal",
+      "description": "Crisp neutral paper surfaces modeled on Obsidian Minimal for long writing sessions.",
+      "mode": "light",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "light",
+        "minimal",
+        "obsidian-inspired",
+        "clean"
+      ],
+      "swatches": [
+        "#ffffff",
+        "#f5f5f5",
+        "#fafafa",
+        "#222222",
+        "#6c5ce7"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-minimal-light.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "things-dark",
+      "name": "Things Dark",
+      "author": "Sophia · Inspired by Things",
+      "description": "Tactile slate-blue workspace with sky-blue highlights and crisp task hierarchy.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "things",
+        "obsidian-inspired",
+        "blue"
+      ],
+      "swatches": [
+        "#1d2228",
+        "#171b20",
+        "#252b33",
+        "#e3e8ee",
+        "#4da3ff"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-things-dark.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "things-light",
+      "name": "Things Light",
+      "author": "Sophia · Inspired by Things",
+      "description": "Airy porcelain canvas with cobalt accents inspired by native macOS task lists.",
+      "mode": "light",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "light",
+        "things",
+        "obsidian-inspired",
+        "blue"
+      ],
+      "swatches": [
+        "#ffffff",
+        "#f4f6f8",
+        "#f8fafc",
+        "#24292f",
+        "#2979ff"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-things-light.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "everforest-dark",
+      "name": "Everforest Dark",
+      "author": "Sainnhe · Sophia Edition",
+      "description": "Comfortable mossy-green dark palette engineered for low eye strain.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "everforest",
+        "obsidian-inspired",
+        "green",
+        "warm"
+      ],
+      "swatches": [
+        "#2d353b",
+        "#232a2e",
+        "#343f44",
+        "#d3c6aa",
+        "#a7c080"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-everforest-dark.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "kanagawa",
+      "name": "Kanagawa",
+      "author": "Rebelot · Sophia Edition",
+      "description": "Sumi-ink indigo surfaces accented with wave blue and carp-gold highlights.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "kanagawa",
+        "obsidian-inspired",
+        "indigo",
+        "japanese"
+      ],
+      "swatches": [
+        "#1f1f28",
+        "#16161d",
+        "#2a2a37",
+        "#dcd7ba",
+        "#7e9cd8"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-kanagawa.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "one-dark",
+      "name": "One Dark",
+      "author": "Atom · Sophia Edition",
+      "description": "Balanced cool graphite editor theme with crisp sky-blue interactive focus.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "one-dark",
+        "obsidian-inspired",
+        "classic"
+      ],
+      "swatches": [
+        "#282c34",
+        "#21252b",
+        "#2f343e",
+        "#abb2bf",
+        "#61afef"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-one-dark.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "solarized-dark",
+      "name": "Solarized Dark",
+      "author": "Ethan Schoonover",
+      "description": "Precision-calibrated deep teal-slate canvas paired with clear azure accents.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "solarized",
+        "obsidian-inspired",
+        "classic"
+      ],
+      "swatches": [
+        "#002b36",
+        "#00212b",
+        "#073642",
+        "#93a1a1",
+        "#268bd2"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-solarized-dark.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "dark-b-magenta",
+      "name": "Dark B · Classic",
+      "author": "Sophia",
+      "description": "Sophia’s original Obsidian-inspired dark canvas with magenta accents.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "obsidian",
+        "magenta",
+        "built-in"
+      ],
+      "swatches": [
+        "#1e1e1e",
+        "#161616",
+        "#262626",
+        "#dcddde",
+        "#cd47ab"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-dark-b-magenta.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "tokyo-night",
+      "name": "Tokyo Night",
+      "author": "Enkia",
+      "description": "Cool indigo-night surfaces inspired by neon-lit Tokyo streets.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "indigo",
+        "blue",
+        "tokyo"
+      ],
+      "swatches": [
+        "#1a1b26",
+        "#16161e",
+        "#24283b",
+        "#c0caf5",
+        "#7aa2f7"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-tokyo-night.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "nord",
+      "name": "Nord",
+      "author": "Arctic Ice Studio",
+      "description": "Arctic, north-bluish color palette with calm frosted contrast.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "nord",
+        "blue",
+        "arctic"
+      ],
+      "swatches": [
+        "#2e3440",
+        "#272c36",
+        "#3b4252",
+        "#eceff4",
+        "#88c0d0"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-nord.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "rose-pine",
+      "name": "Rosé Pine",
+      "author": "Rosé Pine",
+      "description": "All natural pine, faux fur and a bit of soho vibes for twilight.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "rose-pine",
+        "warm",
+        "muted"
+      ],
+      "swatches": [
+        "#191724",
+        "#1f1d2e",
+        "#26233a",
+        "#e0def4",
+        "#ebbcba"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-rose-pine.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "gruvbox-dark",
+      "name": "Gruvbox Dark",
+      "author": "Morhetz",
+      "description": "Retro groove warm earth tones with crisp ochre and terracotta.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "gruvbox",
+        "retro",
+        "warm"
+      ],
+      "swatches": [
+        "#282828",
+        "#1d2021",
+        "#32302f",
+        "#ebdbb2",
+        "#fe8019"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-gruvbox-dark.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "author": "Dracula Theme",
+      "description": "Iconic dark violet slate with vivid orchid and cyan highlights.",
+      "mode": "dark",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "dark",
+        "dracula",
+        "violet",
+        "vibrant"
+      ],
+      "swatches": [
+        "#282a36",
+        "#21222c",
+        "#343746",
+        "#f8f8f2",
+        "#bd93f9"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-dracula.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "rose-pine-dawn",
+      "name": "Rosé Pine Dawn",
+      "author": "Rosé Pine",
+      "description": "Warm parchment daylight with muted rose and pine accents.",
+      "mode": "light",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "light",
+        "rose-pine",
+        "parchment",
+        "warm"
+      ],
+      "swatches": [
+        "#faf4ed",
+        "#f2e9e1",
+        "#fffaf3",
+        "#575279",
+        "#d7827e"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-rose-pine-dawn.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "gruvbox-light",
+      "name": "Gruvbox Light",
+      "author": "Morhetz",
+      "description": "Warm cream notebook paper with earthy amber and olive contrast.",
+      "mode": "light",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "light",
+        "gruvbox",
+        "cream",
+        "warm"
+      ],
+      "swatches": [
+        "#fbf1c7",
+        "#f2e5bc",
+        "#f9f5d7",
+        "#3c3836",
+        "#af3a03"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-gruvbox-light.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    },
+    {
+      "id": "solarized-light",
+      "name": "Solarized Light",
+      "author": "Ethan Schoonover",
+      "description": "Precision-engineered warm cream palette for all-day reading.",
+      "mode": "light",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "keywords": [
+        "light",
+        "solarized",
+        "classic",
+        "reading"
+      ],
+      "swatches": [
+        "#fdf6e3",
+        "#eee8d5",
+        "#f5efdc",
+        "#586e75",
+        "#268bd2"
+      ],
+      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-solarized-light.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "source": "official"
+    }
+  ]
 }
