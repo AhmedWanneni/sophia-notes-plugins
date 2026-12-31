@@ -91,6 +91,25 @@
       "downloadUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/excel-sheet-v1.0.0/excel-sheet.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
+    },
+    {
+      "id": "drawio",
+      "name": "Draw.io Diagrams",
+      "author": "DaVinci Notes",
+      "description": "Create and edit flowcharts, UML, architecture, and network diagrams with Draw.io (diagrams.net) plus a built-in offline studio, saving .drawio and editable .drawio.svg files directly in your vault.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write",
+        "editor:write"
+      ],
+      "artifact": "drawio.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/drawio-v1.0.0/drawio.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
+      "source": "official"
     }
   ],
   "themes": [
