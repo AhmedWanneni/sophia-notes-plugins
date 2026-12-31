@@ -34,6 +34,25 @@
       "downloadUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/pixel-cat-v1.1.0/pixel-cat.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "author": "DaVinci Notes",
+      "description": "Sketch hand-drawn diagrams, flowcharts, and wireframes with Excalidraw and save .excalidraw, .excalidraw.md, and .svg files directly in your vault.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write",
+        "editor:write"
+      ],
+      "artifact": "excalidraw.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/excalidraw-v1.0.0/excalidraw.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
+      "source": "official"
     }
   ],
   "themes": [
