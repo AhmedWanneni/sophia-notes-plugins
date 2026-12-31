@@ -15,8 +15,8 @@
         "vault:write"
       ],
       "artifact": "eisenhower-matrix.zip",
-      "downloadUrl": "https://sophia-notes.pages.dev/plugins/eisenhower-matrix.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/eisenhower-matrix-v1.1.0/eisenhower-matrix.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -31,8 +31,8 @@
         "commands"
       ],
       "artifact": "pixel-cat.zip",
-      "downloadUrl": "https://sophia-notes.pages.dev/plugins/pixel-cat.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/pixel-cat-v1.1.0/pixel-cat.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     }
   ],
@@ -58,8 +58,8 @@
         "#dcddde",
         "#bb5b0f"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-dark-b-amber.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-dark-b-amber.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -83,8 +83,8 @@
         "#bfbdb6",
         "#e6b450"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-ayu-dark.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-ayu-dark.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -108,8 +108,8 @@
         "#5c6166",
         "#ff9940"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-ayu-light.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-ayu-light.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -133,8 +133,8 @@
         "#c6d0f5",
         "#ca9ee6"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-catppuccin-frappe.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-catppuccin-frappe.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -158,8 +158,8 @@
         "#4c4f69",
         "#8839ef"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-catppuccin-latte.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-catppuccin-latte.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -183,8 +183,8 @@
         "#222222",
         "#cd47ab"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-light-a.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-light-a.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -208,8 +208,8 @@
         "#dadada",
         "#7f6df2"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-minimal-dark.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-minimal-dark.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -233,8 +233,8 @@
         "#222222",
         "#6c5ce7"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-minimal-light.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-minimal-light.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -258,8 +258,8 @@
         "#e3e8ee",
         "#4da3ff"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-things-dark.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-things-dark.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -283,8 +283,8 @@
         "#24292f",
         "#2979ff"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-things-light.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-things-light.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -309,8 +309,8 @@
         "#d3c6aa",
         "#a7c080"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-everforest-dark.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-everforest-dark.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -335,8 +335,8 @@
         "#dcd7ba",
         "#7e9cd8"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-kanagawa.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-kanagawa.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -360,8 +360,8 @@
         "#abb2bf",
         "#61afef"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-one-dark.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-one-dark.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -385,8 +385,8 @@
         "#93a1a1",
         "#268bd2"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-solarized-dark.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-solarized-dark.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -410,8 +410,8 @@
         "#dcddde",
         "#cd47ab"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-dark-b-magenta.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-dark-b-magenta.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -435,8 +435,8 @@
         "#c0caf5",
         "#7aa2f7"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-tokyo-night.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-tokyo-night.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -460,8 +460,8 @@
         "#eceff4",
         "#88c0d0"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-nord.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-nord.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -485,8 +485,8 @@
         "#e0def4",
         "#ebbcba"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-rose-pine.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-rose-pine.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -510,8 +510,8 @@
         "#ebdbb2",
         "#fe8019"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-gruvbox-dark.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-gruvbox-dark.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -535,8 +535,8 @@
         "#f8f8f2",
         "#bd93f9"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-dracula.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-dracula.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -560,8 +560,8 @@
         "#575279",
         "#d7827e"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-rose-pine-dawn.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-rose-pine-dawn.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -585,8 +585,8 @@
         "#3c3836",
         "#af3a03"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-gruvbox-light.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-gruvbox-light.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     },
     {
@@ -610,8 +610,8 @@
         "#586e75",
         "#268bd2"
       ],
-      "cssUrl": "https://sophia-notes.pages.dev/themes/sophia-solarized-light.css",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes",
+      "cssUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/themes-v1.0.0/sophia-solarized-light.css",
+      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
       "source": "official"
     }
   ]
