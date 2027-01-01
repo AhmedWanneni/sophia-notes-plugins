@@ -15,8 +15,8 @@
         "vault:write"
       ],
       "artifact": "eisenhower-matrix.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/eisenhower-matrix-v1.1.0/eisenhower-matrix.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-eisenhower-matrix/releases/download/v1.1.0/eisenhower-matrix.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-plugin-eisenhower-matrix",
       "source": "official"
     },
     {
@@ -31,8 +31,8 @@
         "commands"
       ],
       "artifact": "pixel-cat.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/pixel-cat-v1.1.0/pixel-cat.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-pixel-cat/releases/download/v1.1.0/pixel-cat.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-plugin-pixel-cat",
       "source": "official"
     },
     {
@@ -50,8 +50,8 @@
         "editor:write"
       ],
       "artifact": "excalidraw.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/excalidraw-v1.0.0/excalidraw.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-excalidraw/releases/download/v1.0.0/excalidraw.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-plugin-excalidraw",
       "source": "official"
     },
     {
@@ -69,8 +69,8 @@
         "editor:write"
       ],
       "artifact": "orphan-finder.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/orphan-finder-v1.0.0/orphan-finder.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-orphan-finder/releases/download/v1.0.0/orphan-finder.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-plugin-orphan-finder",
       "source": "official"
     },
     {
@@ -88,8 +88,8 @@
         "editor:write"
       ],
       "artifact": "excel-sheet.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/excel-sheet-v1.0.0/excel-sheet.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-excel-sheet/releases/download/v1.0.0/excel-sheet.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-plugin-excel-sheet",
       "source": "official"
     },
     {
@@ -107,8 +107,8 @@
         "editor:write"
       ],
       "artifact": "drawio.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/drawio-v1.0.0/drawio.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-drawio/releases/download/v1.0.0/drawio.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-plugin-drawio",
       "source": "official"
     },
     {
@@ -126,8 +126,8 @@
         "editor:write"
       ],
       "artifact": "folio.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/folio-v1.0.0/folio.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-folio/releases/download/v1.0.0/folio.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-plugin-folio",
       "source": "official"
     },
     {
@@ -145,8 +145,8 @@
         "editor:write"
       ],
       "artifact": "databook.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-notes-plugins/releases/download/databook-v1.0.0/databook.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-notes-plugins",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-databook/releases/download/v1.0.0/databook.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-plugin-databook",
       "source": "official"
     }
   ],
