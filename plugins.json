@@ -326,6 +326,626 @@
       "downloadUrl": "https://github.com/AhmedWanneni/section-index/releases/download/v1.0.0/section-index.zip",
       "repo": "https://github.com/AhmedWanneni/section-index",
       "source": "official"
+    },
+    {
+      "id": "batch-frontmatter",
+      "name": "Batch Frontmatter",
+      "author": "DaVinci Notes",
+      "description": "Add or update a YAML frontmatter property across multiple Markdown notes in a folder.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "batch-frontmatter.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/batch-frontmatter.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "book-shelf",
+      "name": "Book Shelf",
+      "author": "DaVinci Notes",
+      "description": "Search books via Open Library and save clean Markdown reading notes with author, year, and ISBN frontmatter.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "network",
+        "vault:write"
+      ],
+      "artifact": "book-shelf.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/book-shelf.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "calc-block",
+      "name": "Calc Block",
+      "author": "DaVinci Notes",
+      "description": "Safely evaluate arithmetic expressions inside your note using a zero-eval parser.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "calc-block.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/calc-block.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "callout-lines",
+      "name": "Callout Lines",
+      "author": "DaVinci Notes",
+      "description": "Wrap selected text into clean Markdown callout blocks (Note, Info, Tip, Warning).",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "callout-lines.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/callout-lines.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "carry-forward",
+      "name": "Carry Forward",
+      "author": "DaVinci Notes",
+      "description": "Copy unchecked checklist items from yesterday's daily note into today's note without duplicates.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "carry-forward.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/carry-forward.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "case-craft",
+      "name": "Case Craft",
+      "author": "DaVinci Notes",
+      "description": "Transform selected text between UPPER, lower, Title Case, Sentence case, kebab-case, and snake_case.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "case-craft.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/case-craft.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "chance-kit",
+      "name": "Chance Kit",
+      "author": "DaVinci Notes",
+      "description": "Roll standard dice notation like 1d20, 2d6+3, or 4d8 and insert the result directly into your note.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "chance-kit.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/chance-kit.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "code-glyph",
+      "name": "Code Glyph",
+      "author": "DaVinci Notes",
+      "description": "Replace :shortcode: tokens like :check:, :fire:, :idea:, and :rocket: in your active note with clean glyphs.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "code-glyph.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/code-glyph.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "data-import",
+      "name": "Data Import",
+      "author": "DaVinci Notes",
+      "description": "Turn a JSON array of records into clean Markdown notes with YAML frontmatter.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:write"
+      ],
+      "artifact": "data-import.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/data-import.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "done-sweep",
+      "name": "Done Sweep",
+      "author": "DaVinci Notes",
+      "description": "Move completed checklist items to the bottom of a note or sweep them away cleanly.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "done-sweep.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/done-sweep.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "field-tuner",
+      "name": "Field Tuner",
+      "author": "DaVinci Notes",
+      "description": "Quickly add or update a YAML frontmatter key/value pair on the active note.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "field-tuner.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/field-tuner.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "focus-clock",
+      "name": "Focus Clock",
+      "author": "DaVinci Notes",
+      "description": "Lightweight focus and break session timer with status bar readout and configurable durations.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands"
+      ],
+      "artifact": "focus-clock.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/focus-clock.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "folder-index",
+      "name": "Folder Index",
+      "author": "DaVinci Notes",
+      "description": "Generate and update an _index.md table of links for every Markdown note inside a chosen folder.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "folder-index.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/folder-index.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "glyph-picker",
+      "name": "Glyph Picker",
+      "author": "DaVinci Notes",
+      "description": "Quickly filter and insert curated emoji and symbol glyphs into your active note.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "glyph-picker.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/glyph-picker.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "grid-columns",
+      "name": "Grid Columns",
+      "author": "DaVinci Notes",
+      "description": "Insert clean 2-column and 3-column side-by-side layouts into Markdown notes.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "grid-columns.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/grid-columns.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "habit-log",
+      "name": "Habit Log",
+      "author": "DaVinci Notes",
+      "description": "Log daily habits and numeric check-ins into a clean Markdown ledger note with running totals.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "habit-log.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/habit-log.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "kitchen-card",
+      "name": "Kitchen Card",
+      "author": "DaVinci Notes",
+      "description": "Scale numeric ingredient quantities (0.5x, 2x, 3x) inside recipe notes cleanly.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "kitchen-card.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/kitchen-card.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "later-queue",
+      "name": "Later Queue",
+      "author": "DaVinci Notes",
+      "description": "Schedule a note link for future review on a daily note (+1d, +7d, or +30d).",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "later-queue.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/later-queue.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "line-mark",
+      "name": "Line Mark",
+      "author": "DaVinci Notes",
+      "description": "Toggle clean <u>underline</u> markup around the active text selection.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "line-mark.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/line-mark.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "line-sorter",
+      "name": "Line Sorter",
+      "author": "DaVinci Notes",
+      "description": "Sort, reverse, deduplicate, and trim lines in the current selection or note.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "line-sorter.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/line-sorter.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "link-card",
+      "name": "Link Card",
+      "author": "DaVinci Notes",
+      "description": "Fetch page title and description metadata via net.fetch and insert a clean Markdown card block.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "network",
+        "editor:write"
+      ],
+      "artifact": "link-card.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/link-card.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "link-titler",
+      "name": "Link Titler",
+      "author": "DaVinci Notes",
+      "description": "Fetch the page title of a URL and insert a clean [Title](url) Markdown link into your active note.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "network",
+        "editor:write"
+      ],
+      "artifact": "link-titler.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/link-titler.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "math-snippets",
+      "name": "Math Snippets",
+      "author": "DaVinci Notes",
+      "description": "Insert clean LaTeX math snippets (fractions, sums, integrals, roots, matrices, align blocks) in one click.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "math-snippets.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/math-snippets.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "memory-deck",
+      "name": "Memory Deck",
+      "author": "DaVinci Notes",
+      "description": "Review simple Q:/A: flashcards directly from your active Markdown note inside a calm tab.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read"
+      ],
+      "artifact": "memory-deck.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/memory-deck.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "note-footnotes",
+      "name": "Note Footnotes",
+      "author": "DaVinci Notes",
+      "description": "Insert sequential Markdown footnotes ([^1], [^2], ...) and append matching definitions automatically.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "note-footnotes.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/note-footnotes.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "note-splitter",
+      "name": "Note Splitter",
+      "author": "DaVinci Notes",
+      "description": "Extract selected Markdown text into a new vault note and replace the selection with a link.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:write",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "note-splitter.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/note-splitter.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "note-tidy",
+      "name": "Note Tidy",
+      "author": "DaVinci Notes",
+      "description": "Format and normalize Markdown notes: trim trailing spaces, collapse excess blank lines, normalize headings, and enforce final newline.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "note-tidy.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/note-tidy.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "outline-numbers",
+      "name": "Outline Numbers",
+      "author": "DaVinci Notes",
+      "description": "Automatically number or strip hierarchical Markdown headings (1., 1.1., 1.2.) in your active note.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "outline-numbers.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/outline-numbers.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "read-pace",
+      "name": "Read Pace",
+      "author": "DaVinci Notes",
+      "description": "Show estimated reading time for the active note in the status bar with adjustable reading speed.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read"
+      ],
+      "artifact": "read-pace.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/read-pace.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "stamp-duty",
+      "name": "Stamp Duty",
+      "author": "DaVinci Notes",
+      "description": "Stamp or refresh the 'updated' timestamp in the active note's YAML frontmatter.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "stamp-duty.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/stamp-duty.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "type-polish",
+      "name": "Type Polish",
+      "author": "DaVinci Notes",
+      "description": "Convert straight quotes, --/--- dashes, and ... ellipses into refined typographic punctuation.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "type-polish.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/type-polish.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "vault-pick",
+      "name": "Vault Pick",
+      "author": "DaVinci Notes",
+      "description": "Surface a random Markdown note from your vault or a chosen folder and insert its link.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "editor:write"
+      ],
+      "artifact": "vault-pick.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/vault-pick.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "vault-replace",
+      "name": "Vault Replace",
+      "author": "DaVinci Notes",
+      "description": "Find and replace text across all Markdown notes in your vault with literal or case-insensitive matching.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "vault-replace.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/vault-replace.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "vault-tally",
+      "name": "Vault Tally",
+      "author": "DaVinci Notes",
+      "description": "Count Markdown notes, total words, and characters across your entire vault or a specific folder.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read"
+      ],
+      "artifact": "vault-tally.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/vault-tally.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "word-lookup",
+      "name": "Word Lookup",
+      "author": "DaVinci Notes",
+      "description": "Look up concise English word definitions and insert them directly into your active note.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "network",
+        "editor:write"
+      ],
+      "artifact": "word-lookup.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/word-lookup.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
     }
   ],
   "themes": [
