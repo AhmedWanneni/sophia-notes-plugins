@@ -6,7 +6,7 @@
       "name": "Eisenhower Matrix",
       "author": "DaVinci Notes",
       "description": "Organize tasks into Urgent/Important quadrants (Do Now, Schedule, Delegate, Eliminate) synced to a vault Markdown note.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -15,7 +15,7 @@
         "vault:write"
       ],
       "artifact": "eisenhower-matrix.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-eisenhower-matrix/releases/download/v1.1.0/eisenhower-matrix.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-eisenhower-matrix/releases/download/v1.2.0/eisenhower-matrix.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-eisenhower-matrix",
       "source": "official"
     },
@@ -24,14 +24,14 @@
       "name": "Pixel Cat",
       "author": "DaVinci Notes",
       "description": "Displays an animated dancing pixel cat in the bottom bar of the desktop app.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
         "commands"
       ],
       "artifact": "pixel-cat.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-pixel-cat/releases/download/v1.1.0/pixel-cat.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-pixel-cat/releases/download/v1.2.0/pixel-cat.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-pixel-cat",
       "source": "official"
     },
@@ -40,7 +40,7 @@
       "name": "Excalidraw",
       "author": "DaVinci Notes",
       "description": "Sketch hand-drawn diagrams, flowcharts, and wireframes with Excalidraw and save .excalidraw, .excalidraw.md, and .svg files directly in your vault.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -50,7 +50,7 @@
         "editor:write"
       ],
       "artifact": "excalidraw.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-excalidraw/releases/download/v1.0.0/excalidraw.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-excalidraw/releases/download/v1.1.0/excalidraw.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-excalidraw",
       "source": "official"
     },
@@ -59,7 +59,7 @@
       "name": "Orphan Finder",
       "author": "DaVinci Notes",
       "description": "Find orphaned files, unlinked notes, and unreferenced images across your vault with instant filtering, link insertion, markdown reports, and safe cleanup.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -69,7 +69,7 @@
         "editor:write"
       ],
       "artifact": "orphan-finder.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-orphan-finder/releases/download/v1.0.0/orphan-finder.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-orphan-finder/releases/download/v1.1.0/orphan-finder.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-orphan-finder",
       "source": "official"
     },
@@ -78,7 +78,7 @@
       "name": "Excel & Spreadsheets",
       "author": "DaVinci Notes",
       "description": "Open, edit, and create native .xlsx, .ods, .csv, and .tsv spreadsheets inside your vault with formulas, multi-sheet tabs, sorting, filtering, formatting, and 1-click Markdown table embeds.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -88,7 +88,7 @@
         "editor:write"
       ],
       "artifact": "excel-sheet.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-excel-sheet/releases/download/v1.0.0/excel-sheet.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-excel-sheet/releases/download/v1.1.0/excel-sheet.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-excel-sheet",
       "source": "official"
     },
@@ -97,7 +97,7 @@
       "name": "Draw.io Diagrams",
       "author": "DaVinci Notes",
       "description": "Create and edit flowcharts, UML, architecture, and network diagrams with Draw.io (diagrams.net) plus a built-in offline studio, saving .drawio and editable .drawio.svg files directly in your vault.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -107,7 +107,7 @@
         "editor:write"
       ],
       "artifact": "drawio.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-drawio/releases/download/v1.0.0/drawio.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-drawio/releases/download/v1.1.0/drawio.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-drawio",
       "source": "official"
     },
@@ -116,7 +116,7 @@
       "name": "Folio Workspace",
       "author": "DaVinci Notes",
       "description": "Unified Page + Edgeless infinite workspace (like AFFiNE) right inside Sophia: write structured block docs, switch seamlessly to an infinite board with live Note cards, sticky notes, mindmaps, connectors, shapes, brush strokes, and Frame presentations, saved as .folio files in your vault.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -126,7 +126,7 @@
         "editor:write"
       ],
       "artifact": "folio.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-folio/releases/download/v1.0.0/folio.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-folio/releases/download/v1.1.0/folio.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-folio",
       "source": "official"
     },
@@ -135,7 +135,7 @@
       "name": "Databook",
       "author": "DaVinci Notes",
       "description": "Structured data pages with Table, Board, Gallery, Dashboard, and List views, typed properties, live calculations, rich item pages with interactive checklists, and reusable custom templates saved as .databook files in your vault.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -145,8 +145,62 @@
         "editor:write"
       ],
       "artifact": "databook.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-databook/releases/download/v1.0.0/databook.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-databook/releases/download/v1.1.0/databook.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-databook",
+      "source": "official"
+    },
+    {
+      "id": "blueprint-studio",
+      "name": "Blueprint Studio",
+      "author": "DaVinci Notes",
+      "description": "Reusable Markdown note blueprints with dynamic date, time, title, folder, and ID variables — safe and zero arbitrary code execution.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write",
+        "editor:write"
+      ],
+      "artifact": "blueprint-studio.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-blueprint-studio/releases/download/v1.0.0/blueprint-studio.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-plugin-blueprint-studio",
+      "source": "official"
+    },
+    {
+      "id": "trail-log",
+      "name": "Trail Log",
+      "author": "DaVinci Notes",
+      "description": "Keep a quiet, filterable trail of recently opened and pinned vault notes.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read"
+      ],
+      "artifact": "trail-log.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-trail-log/releases/download/v1.0.0/trail-log.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-plugin-trail-log",
+      "source": "official"
+    },
+    {
+      "id": "rhythm-journal",
+      "name": "Rhythm Journal",
+      "author": "DaVinci Notes",
+      "description": "Create daily, weekly, monthly, quarterly, and yearly journal notes with clean folder paths and starter headings.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "rhythm-journal.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-rhythm-journal/releases/download/v1.0.0/rhythm-journal.zip",
+      "repo": "https://github.com/AhmedWanneni/sophia-plugin-rhythm-journal",
       "source": "official"
     }
   ],
