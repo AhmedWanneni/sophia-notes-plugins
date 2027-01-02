@@ -40,7 +40,7 @@
       "name": "Excalidraw",
       "author": "DaVinci Notes",
       "description": "Sketch hand-drawn diagrams, flowcharts, and wireframes with Excalidraw and save .excalidraw, .excalidraw.md, and .svg files directly in your vault.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -50,7 +50,7 @@
         "editor:write"
       ],
       "artifact": "excalidraw.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-excalidraw/releases/download/v1.1.0/excalidraw.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-excalidraw/releases/download/v1.1.1/excalidraw.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-excalidraw",
       "source": "official"
     },
@@ -78,7 +78,7 @@
       "name": "Excel & Spreadsheets",
       "author": "DaVinci Notes",
       "description": "Open, edit, and create native .xlsx, .ods, .csv, and .tsv spreadsheets inside your vault with formulas, multi-sheet tabs, sorting, filtering, formatting, and 1-click Markdown table embeds.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -88,7 +88,7 @@
         "editor:write"
       ],
       "artifact": "excel-sheet.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-excel-sheet/releases/download/v1.1.0/excel-sheet.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-excel-sheet/releases/download/v1.1.1/excel-sheet.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-excel-sheet",
       "source": "official"
     },
@@ -97,7 +97,7 @@
       "name": "Draw.io Diagrams",
       "author": "DaVinci Notes",
       "description": "Create and edit flowcharts, UML, architecture, and network diagrams with Draw.io (diagrams.net) plus a built-in offline studio, saving .drawio and editable .drawio.svg files directly in your vault.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -107,7 +107,7 @@
         "editor:write"
       ],
       "artifact": "drawio.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-drawio/releases/download/v1.1.0/drawio.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-drawio/releases/download/v1.1.1/drawio.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-drawio",
       "source": "official"
     },
@@ -116,7 +116,7 @@
       "name": "Folio Workspace",
       "author": "DaVinci Notes",
       "description": "Unified Page + Edgeless infinite workspace (like AFFiNE) right inside Sophia: write structured block docs, switch seamlessly to an infinite board with live Note cards, sticky notes, mindmaps, connectors, shapes, brush strokes, and Frame presentations, saved as .folio files in your vault.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -126,7 +126,7 @@
         "editor:write"
       ],
       "artifact": "folio.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-folio/releases/download/v1.1.0/folio.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-folio/releases/download/v1.1.1/folio.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-folio",
       "source": "official"
     },
@@ -135,7 +135,7 @@
       "name": "Databook",
       "author": "DaVinci Notes",
       "description": "Structured data pages with Table, Board, Gallery, Dashboard, and List views, typed properties, live calculations, rich item pages with interactive checklists, and reusable custom templates saved as .databook files in your vault.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -145,7 +145,7 @@
         "editor:write"
       ],
       "artifact": "databook.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-databook/releases/download/v1.1.0/databook.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-databook/releases/download/v1.1.1/databook.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-databook",
       "source": "official"
     },
