@@ -1471,6 +1471,109 @@
       "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.5.0/era-clock.zip",
       "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
+    },
+    {
+      "id": "hero-card",
+      "name": "Hero Card",
+      "author": "DaVinci Notes",
+      "description": "Insert clean RPG character and monster stat blocks as Markdown tables.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "hero-card.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.6.0/hero-card.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "lineage-tree",
+      "name": "Lineage Tree",
+      "author": "DaVinci Notes",
+      "description": "Turn simple 'Parent -> Child' lines into a Mermaid family or organization tree diagram.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "lineage-tree.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.6.0/lineage-tree.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "chart-block",
+      "name": "Chart Block",
+      "author": "DaVinci Notes",
+      "description": "Turn simple 'Label: Number' pairs into Mermaid pie chart blocks right inside your note.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "chart-block.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.6.0/chart-block.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "task-export",
+      "name": "Task Export",
+      "author": "DaVinci Notes",
+      "description": "Export all open checklist items across your vault into a single Tasks Export.md note.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "task-export.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.6.0/task-export.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "link-audit",
+      "name": "Link Audit",
+      "author": "DaVinci Notes",
+      "description": "Scan your vault for broken [[wikilinks]] whose target notes do not exist.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read"
+      ],
+      "artifact": "link-audit.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.6.0/link-audit.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "schema-check",
+      "name": "Schema Check",
+      "author": "DaVinci Notes",
+      "description": "Check Markdown notes in a folder for missing required YAML frontmatter keys.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read"
+      ],
+      "artifact": "schema-check.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.6.0/schema-check.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
     }
   ],
   "themes": [
