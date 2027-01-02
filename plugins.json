@@ -1263,6 +1263,111 @@
       "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.3.0/table-tidy.zip",
       "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
+    },
+    {
+      "id": "block-wrap",
+      "name": "Block Wrap",
+      "author": "DaVinci Notes",
+      "description": "Wrap selected text inside collapsible <details>, code, quote, or centered HTML blocks.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "block-wrap.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.4.0/block-wrap.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "media-caption",
+      "name": "Media Caption",
+      "author": "DaVinci Notes",
+      "description": "Insert image embeds paired with clean italic caption lines underneath.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "media-caption.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.4.0/media-caption.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "link-clean",
+      "name": "Link Clean",
+      "author": "DaVinci Notes",
+      "description": "Extract and deduplicate all URLs and wikilinks from the active note into a clean list.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read"
+      ],
+      "artifact": "link-clean.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.4.0/link-clean.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "daily-desk",
+      "name": "Daily Desk",
+      "author": "DaVinci Notes",
+      "description": "Maintain a clean Dashboard.md home note with pinned links and quick links to recent notes.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "daily-desk.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.4.0/daily-desk.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "quick-memo",
+      "name": "Quick Memo",
+      "author": "DaVinci Notes",
+      "description": "Capture short timestamped memo lines into Memos.md with zero friction.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "quick-memo.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.4.0/quick-memo.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "meta-card",
+      "name": "Meta Card",
+      "author": "DaVinci Notes",
+      "description": "Render a note's YAML frontmatter as a crisp readable property summary inside the tab.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read"
+      ],
+      "artifact": "meta-card.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.4.0/meta-card.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
     }
   ],
   "themes": [
