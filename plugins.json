@@ -946,6 +946,111 @@
       "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.0.0/word-lookup.zip",
       "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
+    },
+    {
+      "id": "verse-cite",
+      "name": "Verse Cite",
+      "author": "DaVinci Notes",
+      "description": "Fetch verse passages and insert clean Markdown blockquote citations.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "network",
+        "editor:write"
+      ],
+      "artifact": "verse-cite.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.1.0/verse-cite.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "clip-parser",
+      "name": "Clip Parser",
+      "author": "DaVinci Notes",
+      "description": "Convert pasted book highlights and clippings into clean Markdown blockquotes.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "clip-parser.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.1.0/clip-parser.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "bib-cite",
+      "name": "Bib Cite",
+      "author": "DaVinci Notes",
+      "description": "Parse pasted BibTeX entries into clean Markdown reference lists.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "bib-cite.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.1.0/bib-cite.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "event-track",
+      "name": "Event Track",
+      "author": "DaVinci Notes",
+      "description": "Sort dated lines (YYYY-MM-DD | Event) into a crisp chronological Markdown timeline.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "event-track.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.1.0/event-track.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "streak-grid",
+      "name": "Streak Grid",
+      "author": "DaVinci Notes",
+      "description": "Measure your daily note writing streak and total active days directly from your vault.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read"
+      ],
+      "artifact": "streak-grid.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.1.0/streak-grid.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "quote-bank",
+      "name": "Quote Bank",
+      "author": "DaVinci Notes",
+      "description": "Collect all Markdown blockquotes across your vault into a single organized Quotes.md digest.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "quote-bank.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.1.0/quote-bank.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
     }
   ],
   "themes": [
