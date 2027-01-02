@@ -226,7 +226,7 @@
       "name": "List Crafter",
       "author": "DaVinci Notes",
       "description": "Structured Markdown list & outline actions: indent, outdent, sort, convert bullets/numbers/tasks, and tidy spacing.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -235,7 +235,7 @@
         "editor:write"
       ],
       "artifact": "list-crafter.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-list-crafter/releases/download/v1.0.0/list-crafter.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-list-crafter/releases/download/v1.0.1/list-crafter.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-list-crafter",
       "source": "official"
     },
@@ -262,7 +262,7 @@
       "name": "Prose Pulse",
       "author": "DaVinci Notes",
       "description": "Live word, character, sentence, paragraph, and reading-time stats for your active note and selection.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -270,7 +270,7 @@
         "editor:read"
       ],
       "artifact": "prose-pulse.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-prose-pulse/releases/download/v1.0.0/prose-pulse.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-prose-pulse/releases/download/v1.0.1/prose-pulse.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-prose-pulse",
       "source": "official"
     },
@@ -279,7 +279,7 @@
       "name": "Link Wrap",
       "author": "DaVinci Notes",
       "description": "Wrap selected text with a URL into clean Markdown links in one step.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -288,7 +288,7 @@
         "editor:write"
       ],
       "artifact": "link-wrap.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-link-wrap/releases/download/v1.0.0/link-wrap.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-link-wrap/releases/download/v1.0.1/link-wrap.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-link-wrap",
       "source": "official"
     },
@@ -297,7 +297,7 @@
       "name": "Date Whisper",
       "author": "DaVinci Notes",
       "description": "Turn natural phrases like 'today', 'tomorrow', 'next monday', or 'in 5 days' into clean ISO dates or note links.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minAppVersion": "0.1.0",
       "permissions": [
         "ui:view",
@@ -305,7 +305,7 @@
         "editor:write"
       ],
       "artifact": "date-whisper.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-date-whisper/releases/download/v1.0.0/date-whisper.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-date-whisper/releases/download/v1.0.1/date-whisper.zip",
       "repo": "https://github.com/AhmedWanneni/sophia-plugin-date-whisper",
       "source": "official"
     }
