@@ -1368,6 +1368,109 @@
       "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.4.0/meta-card.zip",
       "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
+    },
+    {
+      "id": "feed-digest",
+      "name": "Feed Digest",
+      "author": "DaVinci Notes",
+      "description": "Fetch an RSS or Atom feed and insert the latest headlines as clean Markdown links.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "network",
+        "editor:write"
+      ],
+      "artifact": "feed-digest.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.5.0/feed-digest.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "show-notes",
+      "name": "Show Notes",
+      "author": "DaVinci Notes",
+      "description": "Insert clean podcast and video timestamp markers and structured episode note headers.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "show-notes.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.5.0/show-notes.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "code-fence",
+      "name": "Code Fence",
+      "author": "DaVinci Notes",
+      "description": "Wrap selected text inside a clean language-tagged Markdown code fence.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "code-fence.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.5.0/code-fence.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "plot-beat",
+      "name": "Plot Beat",
+      "author": "DaVinci Notes",
+      "description": "Insert clean story scene and beat sheet templates (Three-Act, Hero Beat, Scene Card).",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "plot-beat.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.5.0/plot-beat.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "turn-order",
+      "name": "Turn Order",
+      "author": "DaVinci Notes",
+      "description": "Track tabletop turn order sorted by initiative score and advance turns cleanly.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands"
+      ],
+      "artifact": "turn-order.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.5.0/turn-order.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "era-clock",
+      "name": "Era Clock",
+      "author": "DaVinci Notes",
+      "description": "Convert day numbers into formatted fictional calendar dates for worldbuilding notes.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "era-clock.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.5.0/era-clock.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
     }
   ],
   "themes": [
