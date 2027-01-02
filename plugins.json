@@ -1156,6 +1156,113 @@
       "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.2.0/tag-router.zip",
       "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
+    },
+    {
+      "id": "slide-split",
+      "name": "Slide Split",
+      "author": "DaVinci Notes",
+      "description": "Insert clean Markdown presentation slide separators, speaker notes, and starter decks.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "slide-split.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.3.0/slide-split.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "folder-brief",
+      "name": "Folder Brief",
+      "author": "DaVinci Notes",
+      "description": "Create a clean folder overview note (<Folder>/<Folder>.md) listing links to its child notes.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "folder-brief.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.3.0/folder-brief.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "draft-stitch",
+      "name": "Draft Stitch",
+      "author": "DaVinci Notes",
+      "description": "Compile all Markdown notes inside a folder into a single sorted Manuscript.md draft.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "draft-stitch.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.3.0/draft-stitch.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "phrase-swap",
+      "name": "Phrase Swap",
+      "author": "DaVinci Notes",
+      "description": "Apply reusable glossary or phrase replacements inside the active note.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "phrase-swap.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.3.0/phrase-swap.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "secret-mask",
+      "name": "Secret Mask",
+      "author": "DaVinci Notes",
+      "description": "Redact email addresses and API-style secret tokens in your active note before sharing.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "secret-mask.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.3.0/secret-mask.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "table-tidy",
+      "name": "Table Tidy",
+      "author": "DaVinci Notes",
+      "description": "Format and align Markdown pipe tables so columns line up cleanly in source mode.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "table-tidy.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.3.0/table-tidy.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
     }
   ],
   "themes": [
