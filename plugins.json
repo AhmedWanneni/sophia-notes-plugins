@@ -15,8 +15,8 @@
         "vault:write"
       ],
       "artifact": "eisenhower-matrix.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-eisenhower-matrix/releases/download/v1.2.0/eisenhower-matrix.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-eisenhower-matrix",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/eisenhower-matrix.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -31,8 +31,8 @@
         "commands"
       ],
       "artifact": "pixel-cat.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-pixel-cat/releases/download/v1.2.0/pixel-cat.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-pixel-cat",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/pixel-cat.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -50,8 +50,8 @@
         "editor:write"
       ],
       "artifact": "excalidraw.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-excalidraw/releases/download/v1.1.1/excalidraw.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-excalidraw",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/excalidraw.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -69,8 +69,8 @@
         "editor:write"
       ],
       "artifact": "orphan-finder.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-orphan-finder/releases/download/v1.1.0/orphan-finder.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-orphan-finder",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/orphan-finder.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -88,8 +88,8 @@
         "editor:write"
       ],
       "artifact": "excel-sheet.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-excel-sheet/releases/download/v1.1.1/excel-sheet.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-excel-sheet",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/excel-sheet.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -107,8 +107,8 @@
         "editor:write"
       ],
       "artifact": "drawio.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-drawio/releases/download/v1.1.1/drawio.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-drawio",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/drawio.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -126,8 +126,8 @@
         "editor:write"
       ],
       "artifact": "folio.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-folio/releases/download/v1.1.1/folio.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-folio",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/folio.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -145,8 +145,8 @@
         "editor:write"
       ],
       "artifact": "databook.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-databook/releases/download/v1.1.1/databook.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-databook",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/databook.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -164,8 +164,8 @@
         "editor:write"
       ],
       "artifact": "blueprint-studio.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-blueprint-studio/releases/download/v1.0.0/blueprint-studio.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-blueprint-studio",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/blueprint-studio.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -181,8 +181,8 @@
         "vault:read"
       ],
       "artifact": "trail-log.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-trail-log/releases/download/v1.0.0/trail-log.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-trail-log",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/trail-log.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -199,8 +199,8 @@
         "vault:write"
       ],
       "artifact": "rhythm-journal.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-rhythm-journal/releases/download/v1.0.0/rhythm-journal.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-rhythm-journal",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/rhythm-journal.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -217,8 +217,8 @@
         "editor:write"
       ],
       "artifact": "vault-migrator.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-vault-migrator/releases/download/v1.0.0/vault-migrator.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-vault-migrator",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/vault-migrator.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -235,8 +235,8 @@
         "editor:write"
       ],
       "artifact": "list-crafter.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-list-crafter/releases/download/v1.0.1/list-crafter.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-list-crafter",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/list-crafter.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -253,8 +253,8 @@
         "vault:write"
       ],
       "artifact": "tag-studio.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-tag-studio/releases/download/v1.0.0/tag-studio.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-tag-studio",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/tag-studio.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -270,8 +270,8 @@
         "editor:read"
       ],
       "artifact": "prose-pulse.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-prose-pulse/releases/download/v1.0.1/prose-pulse.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-prose-pulse",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/prose-pulse.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -288,8 +288,8 @@
         "editor:write"
       ],
       "artifact": "link-wrap.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-link-wrap/releases/download/v1.0.1/link-wrap.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-link-wrap",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/link-wrap.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -305,8 +305,8 @@
         "editor:write"
       ],
       "artifact": "date-whisper.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/sophia-plugin-date-whisper/releases/download/v1.0.1/date-whisper.zip",
-      "repo": "https://github.com/AhmedWanneni/sophia-plugin-date-whisper",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/date-whisper.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
@@ -323,8 +323,8 @@
         "editor:write"
       ],
       "artifact": "section-index.zip",
-      "downloadUrl": "https://github.com/AhmedWanneni/section-index/releases/download/v1.0.0/section-index.zip",
-      "repo": "https://github.com/AhmedWanneni/section-index",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.7.0/section-index.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
     },
     {
