@@ -1051,6 +1051,111 @@
       "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.1.0/quote-bank.zip",
       "repo": "https://github.com/AhmedWanneni/official-plugins",
       "source": "official"
+    },
+    {
+      "id": "block-anchor",
+      "name": "Block Anchor",
+      "author": "DaVinci Notes",
+      "description": "Append a short unique block ID (^id) to the current line for clean block links.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "block-anchor.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.2.0/block-anchor.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "flow-blocks",
+      "name": "Flow Blocks",
+      "author": "DaVinci Notes",
+      "description": "One-click insertion of clean Mermaid diagram skeletons directly into your active note.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "flow-blocks.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.2.0/flow-blocks.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "branch-map",
+      "name": "Branch Map",
+      "author": "DaVinci Notes",
+      "description": "Convert the headings of the active note into a clean Mermaid mindmap code block.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "branch-map.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.2.0/branch-map.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "quick-actions",
+      "name": "Quick Actions",
+      "author": "DaVinci Notes",
+      "description": "Save reusable text snippet buttons and insert them into your active note with one click.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:write"
+      ],
+      "artifact": "quick-actions.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.2.0/quick-actions.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "heading-sync",
+      "name": "Heading Sync",
+      "author": "DaVinci Notes",
+      "description": "Keep the note's YAML frontmatter title field in sync with its first H1 heading.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "editor:read",
+        "editor:write"
+      ],
+      "artifact": "heading-sync.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.2.0/heading-sync.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
+    },
+    {
+      "id": "tag-router",
+      "name": "Tag Router",
+      "author": "DaVinci Notes",
+      "description": "Move Markdown notes matching a specific #tag into a destination folder safely.",
+      "version": "1.0.0",
+      "minAppVersion": "0.1.0",
+      "permissions": [
+        "ui:view",
+        "commands",
+        "vault:read",
+        "vault:write"
+      ],
+      "artifact": "tag-router.zip",
+      "downloadUrl": "https://github.com/AhmedWanneni/official-plugins/releases/download/plugins-v1.2.0/tag-router.zip",
+      "repo": "https://github.com/AhmedWanneni/official-plugins",
+      "source": "official"
     }
   ],
   "themes": [
